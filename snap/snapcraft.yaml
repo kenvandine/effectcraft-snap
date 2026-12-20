@@ -1,7 +1,7 @@
 name: effectcraft
 title: EffectCraft
 base: core26
-version: '0.26.0'
+version: '0.27.0'
 summary: Motion graphics and visual effects compositor
 description: |
   EffectCraft is an open-source, native motion graphics and visual effects compositor with keyframe animation.
